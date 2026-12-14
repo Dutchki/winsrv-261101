@@ -1,0 +1,20 @@
+# Relie ce dépôt au portfolio. Le site lit aussi le README : titre, résumé, schéma,
+# besoin, étapes, pannes, résultat, ce que j'en retiens.
+# Pour que le projet apparaisse : ajouter le sujet « portfolio » au dépôt
+# (roue dentée à côté de « About », champ « Topics »).
+
+# true : visible seulement dans les aperçus du site. Passer à false quand le projet est relu.
+brouillon: true
+
+cadre: Formation
+statut: Terminé
+periode: "Octobre 2026"
+role: "Seul, en machines virtuelles"
+
+outils: [Windows Server 2025, Server Core, Windows 11, Active Directory, DNS, DHCP, GPO, PowerShell, VMware Workstation]
+
+# Les compétences que le projet prouve : leurs identifiants sur la carte du site
+competences: [windows-server, active-directory, dns, dhcp, gpo, ntfs, windows-11, powershell, adressage-ipv4, vmware-workstation]
+
+# La place parmi les projets : le plus petit en premier
+ordre: 4

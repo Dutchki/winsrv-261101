@@ -1,0 +1,33 @@
+# Jamais dans un dépôt public : mots de passe, clés, coffres et exports de configuration bruts.
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa*
+id_ecdsa*
+id_ed25519*
+*.kdbx
+*.ovpn
+secrets/
+
+# Fichiers de réponse Windows : ils contiennent souvent des mots de passe en clair.
+# Une fois nettoyé, on peut en ajouter un exprès : git add -f
+unattend*.xml
+autounattend*.xml
+
+# Disques et images de machines virtuelles : trop lourds pour un dépôt.
+*.iso
+*.img
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow2
+*.ova
+*.ovf
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
