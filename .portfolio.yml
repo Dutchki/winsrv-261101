@@ -4,7 +4,7 @@
 # (roue dentée à côté de « About », champ « Topics »).
 
 # true : visible seulement dans les aperçus du site. Passer à false quand le projet est relu.
-brouillon: true
+brouillon: false
 
 cadre: Formation
 statut: Terminé
