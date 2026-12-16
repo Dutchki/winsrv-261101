@@ -18,3 +18,19 @@ competences: [windows-server, active-directory, dns, dhcp, gpo, ntfs, windows-11
 
 # La place parmi les projets : le plus petit en premier
 ordre: 4
+
+# Les captures montrées sur la page du projet : quelques-unes, pas toutes (huit au plus).
+# Les autres restent dans docs/. image : le chemin dans ce dépôt ; legende : ce qu'on y voit.
+captures:
+  - image: docs/captures/annuaire-nextinfo/04-promotion-dc-core.png
+    legende: "Install-ADDSDomainController sur DC-CORE, en Server Core : validation de l'environnement, tests réussis, installation du DNS"
+  - image: docs/captures/annuaire-nextinfo/05-replication.png
+    legende: "repadmin /replsummary : 0 échec sur 5, dans les deux sens, entre DC-01 et DC-CORE"
+  - image: docs/captures/infra-tssrlyon/05-zones-dns.png
+    legende: "La console DNS : les zones _msdcs.tssrlyon.lan et tssrlyon.lan, avec les dossiers _sites, _tcp, _udp et les enregistrements de srvdc-01"
+  - image: docs/captures/infra-tssrlyon/12-plage-dhcp.png
+    legende: "La plage de l'étendue DHCP : de 192.168.1.100 à 192.168.1.200, masque 255.255.255.0"
+  - image: docs/captures/infra-tssrlyon/44-gpresult.png
+    legende: "gpresult /r avec un compte de l'informatique : la GPO du fond d'écran appliquée, GPO_INTERDIRE_CMD refusée par le filtrage"
+  - image: docs/captures/infra-tssrlyon/35-fond-applique.png
+    legende: "Le bureau de PC-CLIENT01 avec le fond d'écran imposé par la GPO"
