@@ -34,3 +34,18 @@ captures:
     legende: "gpresult /r avec un compte de l'informatique : la GPO du fond d'écran appliquée, GPO_INTERDIRE_CMD refusée par le filtrage"
   - image: docs/captures/infra-tssrlyon/35-fond-applique.png
     legende: "Le bureau de PC-CLIENT01 avec le fond d'écran imposé par la GPO"
+
+# L'anglais du portfolio : les champs courts, et les légendes des captures dans le même ordre.
+# Le reste vient de README.en.md.
+en:
+  statut: Finished
+  periode: "October 2026"
+  role: "On my own, in virtual machines"
+  captures:
+    - "Install-ADDSDomainController on DC-CORE, in Server Core: environment validation, tests passed, DNS installation"
+    - "repadmin /replsummary: 0 failures out of 5, in both directions, between DC-01 and DC-CORE"
+    - "The DNS console: the _msdcs.tssrlyon.lan and tssrlyon.lan zones, with the _sites, _tcp and _udp folders and the srvdc-01 records"
+    - "The range of the DHCP scope: from 192.168.1.100 to 192.168.1.200, mask 255.255.255.0"
+    - "gpresult /r with an IT account: the wallpaper GPO applied, GPO_INTERDIRE_CMD denied by the filtering"
+    - "The PC-CLIENT01 desktop with the wallpaper enforced by the GPO"
+
